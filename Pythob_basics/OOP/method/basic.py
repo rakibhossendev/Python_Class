@@ -5,13 +5,13 @@ class Student:
         self.age = age
         self.cgpa = cgpa
 
-    def show_data(self):
+    def show_data(self): # add two number
         print("Student Id: ",self.student_id)
         print("Name: ",self.name)
 
 s1 = Student(322111,"Rahul",13,4.00)
-    # Object.methodName / function name
 s1.show_data()
+# Object.methodName / function name
 
 # def add(a,b):
 #     print("sum = ", a + b)
